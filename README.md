@@ -131,3 +131,5 @@ This project demonstrates practical IAM / IGA / GRC engineering capability by sh
 - Modern identity security architecture thinking
 
 It represents a working prototype of how identity risk scoring systems evolve into automated governance and response frameworks in enterprise environments.
+
+This project is part of a broader Identity & Governance portfolio focused on risk-based access control, policy enforcement, and automated governance workflows.
